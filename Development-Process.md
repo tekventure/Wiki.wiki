@@ -8,9 +8,10 @@
                      > git pull tek master
 3. Create a local branch based off the latest master. (branch name should be ticket number)
 
-          * to-do : git checkout -b MED1
+          *  git checkout -b MED1
 4. Develop your changes
 5. Create PR
+          
           * add your changes, 
                         > git add <filename>
           * commit your changes 
