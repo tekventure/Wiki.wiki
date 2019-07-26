@@ -1,5 +1,6 @@
 1.  Review Jira Ticket
 2.  Pull the latest of master
+
           * remember you will always take latest from tekventure
              * todo that, > add remote add tek https://github.com/tekventure/MEDTek_V1
           * to pull latest, > git pull tek master
