@@ -2,7 +2,7 @@
 2.  Pull the latest of master
 
           * remember you will always take latest from tekventure
-             *       git add remote add tek https://github.com/tekventure/MEDTek_V1
+             *       git remote add tek https://github.com/tekventure/MEDTek_V1
           * to pull latest, 
                      git pull tek master
 3. Create a local branch based off the latest master. (branch name should be ticket number)
