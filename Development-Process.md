@@ -13,11 +13,11 @@
 5. Create PR
           
           * add your changes, 
-                        > git add <filename>
+                        git add <filename>
           * commit your changes 
-                        >  git commit -m "<TikectName> <a comment>"
+                        git commit -m "<TikectName> <a comment>"
           * push to your local branch 
-                        > git push origin <branchname>
+                        git push origin <branchname>
           * create pr from github
 
 
